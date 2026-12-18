@@ -3,6 +3,17 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [0.5.58](https://github.com/HomecareHomebase/azure-bake/compare/azure-bake@0.5.57...azure-bake@0.5.58) (2026-12-18)
+
+
+### Bug Fixes
+
+* **system:** pin sax for CLI startup and smoke-test the runtime image ([#350](https://github.com/HomecareHomebase/azure-bake/issues/350)) ([1aa6f4c](https://github.com/HomecareHomebase/azure-bake/commit/1aa6f4c5c7694f67ade76ef9f030eb98503bc4ca))
+
+
+
+
+
 ## [0.5.57](https://github.com/HomecareHomebase/azure-bake/compare/azure-bake@0.5.56...azure-bake@0.5.57) (2026-12-18)
 
 
