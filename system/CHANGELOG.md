@@ -3,6 +3,17 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [0.5.57](https://github.com/HomecareHomebase/azure-bake/compare/azure-bake@0.5.56...azure-bake@0.5.57) (2026-12-18)
+
+
+### Bug Fixes
+
+* **system:** pin sax to 1.8.1 when installing ingredients on Node 16 ([#349](https://github.com/HomecareHomebase/azure-bake/issues/349)) ([1de40c7](https://github.com/HomecareHomebase/azure-bake/commit/1de40c7eb40bb3dd6e039e89db9e67a3b94950d8))
+
+
+
+
+
 ## [0.5.56](https://github.com/HomecareHomebase/azure-bake/compare/azure-bake@0.5.55...azure-bake@0.5.56) (2026-07-22)
 
 **Note:** Version bump only for package azure-bake
