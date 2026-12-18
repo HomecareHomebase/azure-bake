@@ -153,7 +153,8 @@ export class BakePackage {
             if (!skipNpm){
                 logger.log('- ' + ingredientsType)
                 var npm = new ShellRunner(cmd).start()
-                npm.arg("install").arg(ingredientsType).arg("--legacy-peer-deps")
+                // xml2js allows sax 2, which requires a global WritableStream absent in Bake's Node 16 runtime.
+                npm.arg("install").arg(ingredientsType).arg("sax@1.8.1").arg("--legacy-peer-deps")
                 let er = npm.exec()
                 if (er.code != 0){
                     console.log(er)
