@@ -1,6 +1,9 @@
 import {expect} from 'chai'
 import 'mocha'
 
+import * as fs from 'fs'
+import * as os from 'os'
+import * as path from 'path'
 import {BakePackage, IBakeEnvironment} from '../dist/bake-loader'
 
 describe('package-loader', () => {
@@ -37,6 +40,22 @@ describe('package-loader', () => {
             return (auth.serviceId == 'id' && auth.secretKey == 'secret')
         });
         expect(status).true
+
+    });
+
+    it('#fails when the variables file cannot be parsed', ()=>{
+
+        // An apostrophe inside a single-quoted value ends it early, as a commit message once did
+        const file = path.join(os.tmpdir(), 'bake-unparseable.vars')
+        fs.writeFileSync(file, "BUILD_SOURCEVERSIONMESSAGE: 'Show the agency's terms'\n")
+        process.env.BAKE_VARIABLES = file
+        try {
+            expect(() => new BakePackage("./test/bake.yaml")).to.throw('Failed to load global environment variables')
+        }
+        finally {
+            delete process.env.BAKE_VARIABLES
+            fs.unlinkSync(file)
+        }
 
     });
   });

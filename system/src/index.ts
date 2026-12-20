@@ -261,10 +261,10 @@ async function run(): Promise<number> {
 
     let regions: Array<IBakeRegion> = JSON.parse(process.env.BAKE_ENV_REGIONS || "")
 
-    var pkg = new BakePackage(bakeFile)
-    var runner = new BakeRunner(pkg)
-
     try{
+        var pkg = new BakePackage(bakeFile)
+        var runner = new BakeRunner(pkg)
+
         var result = await runner.login()
         if (result){
             await runner.bake(regions)
