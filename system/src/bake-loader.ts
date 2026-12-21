@@ -66,6 +66,9 @@ export class BakePackage {
             logger.debug(content)
             logger.error("Failed to load global environment variables")
             logger.error(e)
+            // Without its variables every recipe condition and token reads as unset, so Bake would skip or
+            // misconfigure every ingredient and still report success. Stop instead.
+            throw new Error("Failed to load global environment variables from BAKE_VARIABLES")
         }
     }
 
