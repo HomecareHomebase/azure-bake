@@ -3,6 +3,17 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [0.5.59](https://github.com/HomecareHomebase/azure-bake/compare/azure-bake@0.5.58...azure-bake@0.5.59) (2026-12-21)
+
+
+### Bug Fixes
+
+* **system:** fail when the global variables file can't be loaded ([#351](https://github.com/HomecareHomebase/azure-bake/issues/351)) ([70d1394](https://github.com/HomecareHomebase/azure-bake/commit/70d1394bfff60d57e49aa437d4bcaafd7575ffdd))
+
+
+
+
+
 ## [0.5.58](https://github.com/HomecareHomebase/azure-bake/compare/azure-bake@0.5.57...azure-bake@0.5.58) (2026-12-18)
 
 
